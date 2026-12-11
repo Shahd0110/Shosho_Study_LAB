@@ -26,6 +26,11 @@ const tasks = [
 ];
 
 function App() {
+  useEffect(() => {
+  if ("serviceWorker" in navigator) {
+    navigator.serviceWorker.register("/sw.js").catch(() => {});
+  }
+}, []);
   const [tab, setTab] = useState<Tab>("home");
   const [name, setName] = useState(
     () => localStorage.getItem("bloom-name") || "Learner"
