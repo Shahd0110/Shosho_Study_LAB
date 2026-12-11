@@ -1,0 +1,38 @@
+
+:root {
+  font-family: 'DM Sans', Arial, sans-serif;
+  font-weight: 400;
+  color: #51465a;
+  background: #fff9fc;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  min-width: 320px;
+  min-height: 100%;
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+}
+
+button, input, select {
+  font-family: inherit;
+}
+
+button:focus-visible,
+input:focus-visible,
+select:focus-visible {
+  outline: 2px solid #bd87ac;
+  outline-offset: 3px;
+}
+
+#root {
+  min-height: 100vh;
+}
